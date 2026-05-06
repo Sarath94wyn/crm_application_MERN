@@ -1,0 +1,247 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 16px;
+  color: #111827;
+  background: radial-gradient(circle at top, #8b5cf6 0%, #3b82f6 35%, #0f172a 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: radial-gradient(circle at top right, rgba(96, 165, 250, 0.18), transparent 35%),
+    linear-gradient(180deg, #060b17 0%, #0f172a 100%);
+  color: #e2e8f0;
+}
+
+button, input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.page-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+}
+
+.auth-card {
+  width: min(520px, 100%);
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 28px;
+  padding: 36px;
+  box-shadow: 0 20px 80px rgba(15, 23, 42, 0.45);
+  backdrop-filter: blur(18px);
+}
+
+.auth-header h2,
+.dashboard-topbar h1 {
+  margin: 0 0 12px;
+  font-size: clamp(2rem, 2.4vw, 2.8rem);
+}
+
+.auth-header p,
+.subtext {
+  color: #94a3b8;
+  line-height: 1.65;
+  margin: 0;
+}
+
+.form-grid,
+.customer-form {
+  display: grid;
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.form-group {
+  display: grid;
+  gap: 10px;
+  color: #cbd5e1;
+  font-size: 0.95rem;
+}
+
+.input-field {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  background: rgba(15, 23, 42, 0.8);
+  color: #e2e8f0;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: rgba(99, 102, 241, 0.85);
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.16);
+}
+
+.primary-button,
+.secondary-button,
+.danger-button {
+  border: none;
+  border-radius: 14px;
+  padding: 14px 20px;
+  color: white;
+  font-weight: 600;
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.primary-button {
+  background: linear-gradient(135deg, #6366f1 0%, #38bdf8 100%);
+  box-shadow: 0 16px 35px rgba(56, 189, 248, 0.24);
+}
+
+.secondary-button {
+  background: rgba(148, 163, 184, 0.14);
+  color: #cbd5e1;
+}
+
+.danger-button {
+  background: #ef4444;
+  box-shadow: 0 12px 24px rgba(239, 68, 68, 0.18);
+}
+
+.primary-button:hover,
+.secondary-button:hover,
+.danger-button:hover {
+  transform: translateY(-1px);
+}
+
+.auth-footer,
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+  color: #94a3b8;
+}
+
+.auth-footer span,
+.auth-footer .text-link {
+  font-size: 0.95rem;
+}
+
+.text-link {
+  color: #60a5fa;
+  text-decoration: none;
+}
+
+.text-link:hover {
+  text-decoration: underline;
+}
+
+.dashboard-page {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 40px 24px 64px;
+}
+
+.dashboard-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: flex-start;
+  padding: 28px 32px;
+  border-radius: 28px;
+  background: rgba(15, 23, 42, 0.92);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  margin-bottom: 28px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.8rem;
+  color: #7c3aed;
+  margin-bottom: 10px;
+}
+
+.subtext {
+  max-width: 640px;
+}
+
+.dashboard-grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: minmax(320px, 420px) 1fr;
+}
+
+.panel {
+  background: rgba(15, 23, 42, 0.92);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  border-radius: 28px;
+  padding: 28px;
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.18);
+}
+
+.panel-header h2,
+.panel h2 {
+  margin: 0;
+  font-size: 1.45rem;
+}
+
+.customer-list {
+  display: grid;
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.customer-card {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: center;
+  padding: 20px;
+  border-radius: 22px;
+  background: rgba(30, 41, 59, 0.95);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+}
+
+.customer-card h3 {
+  margin: 0 0 8px;
+}
+
+.customer-card p {
+  margin: 4px 0;
+  color: #cbd5e1;
+  font-size: 0.95rem;
+}
+
+.empty-state {
+  color: #94a3b8;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .auth-card,
+  .dashboard-page {
+    padding: 24px;
+  }
+
+  .auth-card {
+    border-radius: 22px;
+  }
+}
